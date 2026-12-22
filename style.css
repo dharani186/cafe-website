@@ -1,0 +1,346 @@
+*{
+    padding: 0px;
+    margin:0px;
+    box-sizing: border-box;
+
+}
+/* Common css */
+a{
+    text-decoration: none;
+    color: black;
+}
+
+h2{
+  color: white;
+}
+p{
+    color: white;
+}
+/* Header css */
+header{
+    background-color: orange;
+    padding: 10px 20px;
+    height: 90px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+header>div{
+    display: flex;
+    align-items: center;
+}
+header>div>img{
+    height: 80px;
+}
+
+header>nav{
+    display: flex;
+    align-items:center ;
+    gap:20px;
+}
+/* Banner css */
+.banner{
+    background-image: url(./Images/herobg.jpg);
+    height:600px;
+    width: 100%;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.banner button{
+    border-radius: 10px;
+    padding: 10px 30px;
+    border: none;
+    border: 1px solid white;
+    margin-top: 200px;
+    margin-left: 44%;
+    background-color: rgba(165, 42, 42, 0.319);
+    color: bisque;
+}
+.banner>div{
+padding-top: 100px;
+margin-left: 110px;
+
+}
+.banner>div>h2{
+    font-family:"Poppins", sans-serif ;
+    font-weight: 700;
+     letter-spacing: 0.35em;
+    font-size: 50px;
+  
+}
+.banner>div>p{
+   font-family: 'Poppins', sans-serif;
+   font-weight: 300; 
+   letter-spacing: 0.25em;
+   font-size:20px;
+}
+
+/* Collection css */
+.top-categories {
+  background-color: #4f3d2b;
+  color: white;
+  padding: 60px 5%;
+  text-align: center; 
+}
+
+.section-header {
+  max-width: 700px;
+  margin: 0 auto 45px auto; 
+}
+
+.section-header h2 {
+  font-family: 'Poppins', sans-serif;
+  font-size: 32px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin-bottom: 12px;
+}
+
+.section-header p {
+  font-family: 'Poppins', sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  color: white;
+}
+
+/* 4-box Grid */
+.categories-grid-one {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 28px;
+  max-width: 1200px;
+  margin: 0 auto;  
+}
+
+/* Individual Card */
+.category-card-one{
+  height: 260px;
+  width: 260px;
+  background: url(./Images/card1.jpg);
+  background-size: cover;
+}
+
+.category-card-one img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Bottom Glassmorphism Label */
+.card-overlay-one{
+
+  width: 100%;
+  padding: 14px 10px;
+  background: rgba(80, 75, 70, 0.55);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  color: #ffffff;
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-align: center;
+  margin-top: 220px;
+ 
+}
+
+/* section 2 */
+.top-milkshakes {
+  background-color: burlywood;
+  color: white;
+  padding: 60px 5%;
+}
+
+/* Header Text Styling */
+.section-header-two{
+  max-width: 700px;
+  margin: 0 auto 45px auto; 
+}
+
+.section-header-two h2 {
+  font-family: 'Poppins', sans-serif;
+  font-size: 32px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin-bottom: 12px;
+  text-align: center;
+}
+
+.section-header-two p {
+  font-family: 'Poppins', sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  color: white;
+  text-align: center;
+}
+
+/* 4-BOX */
+.categories-grid-two {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 28px;
+  max-width: 1200px;
+  margin: 0 auto;  
+}
+
+/* Individual Card */
+.category-card-two {
+
+  height: 350px;
+  width: 400px;
+  background-image: url('./Images/Biscoff\ milkshake.jpeg');
+  background-size: cover;
+}
+
+.category-card-two img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.card-overlay-two{
+
+  width: 100%;
+  padding: 16px 10px;
+  background: rgba(80, 75, 70, 0.55);
+  color: #ffffff;
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin-top: 210px;
+  background: linear-gradient(
+    to bottom,
+    rgba(255, 255, 255, 0.25),
+    rgba(255, 255, 255, 0.55)
+  );
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-top: 1px solid rgba(255, 255, 255, 0.4);
+}
+.card-overlay-two h2{
+  text-align: center;
+}
+.category-card-two .btn-1{
+  margin-top: 10px;
+  margin-left: 5px;
+  padding: 5px 12px;
+}
+
+.card-overlay-two .btn-2{
+  margin-left:0px;
+  margin-top: 15px;
+  background-color: grey;
+  color: white;
+  padding: 5px;
+}
+.card-overlay-two .btn-3{
+  margin-left: 130px;
+    margin-top: 15px;
+    padding: 5px;
+
+}
+
+/* FOOTER SECTION */
+
+.footer {
+    width: 100%;
+    min-height: 300px;
+    background-color: #1f1f1f;
+    padding: 70px 8%;
+}
+
+/* Footer Container */
+
+.footer-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+}
+
+/* Footer Columns */
+
+.footer-box {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+/* Footer Headings */
+
+.footer-box h3 {
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 35px;
+}
+
+/* Footer Links */
+
+.footer-box a {
+    color: #e2d8cc;
+    text-decoration: none;
+    font-size: 16px;
+    margin-bottom: 22px;
+    transition: 0.3s;
+}
+
+.footer-box a:hover {
+    color: #f5a623;
+}
+
+/* Social Media Icons */
+
+.social-icons {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.social-icons a {
+    margin: 0;
+    display: flex;
+    align-items: center;
+}
+
+.social-icons img {
+    width: 32px;
+    height: 32px;
+    object-fit: contain;
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+    .footer-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 35px;
+    }
+
+    .footer {
+        padding: 45px 6%;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .footer-container {
+        grid-template-columns: 1fr 1fr;
+        gap: 25px;
+    }
+
+    .footer-box h3 {
+        font-size: 17px;
+        margin-bottom: 20px;
+    }
+
+    .footer-box a {
+        font-size: 13px;
+    }
+
+    .social-icons img {
+        width: 27px;
+        height: 27px;
+    }
+}
